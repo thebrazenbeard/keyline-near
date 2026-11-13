@@ -11,6 +11,8 @@ import re
 import sys
 from urllib import error, request
 
+import utils.transport
+import utils.session
 ENDPOINT = "https://test.rpc.fastnear.com"
 REQUEST_ID = "near-key-audit-v0"
 MAX_RPC_BYTES = 262144
